@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User-Agent Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>User-Agent Generator</h1>
+
+    <!-- Device Selection -->
+    <div class="select-container">
+        <label for="deviceSelect">Select Device:</label>
+        <select id="deviceSelect">
+            <option value="iphone_14">iPhone 14 Pro Max</option>
+            <option value="iphone_13">iPhone 13 Pro Max</option>
+            <option value="samsung_s22">Samsung Galaxy S22 Ultra</option>
+            <option value="pixel_6">Google Pixel 6 Pro</option>
+            <option value="oneplus_9">OnePlus 9 Pro</option>
+        </select>
+    </div>
+
+    <!-- OS Version Selection -->
+    <div class="select-container">
+        <label for="osVersionSelect">Select OS Version:</label>
+        <select id="osVersionSelect">
+            <option value="16_0">iOS 16.0</option>
+            <option value="15_4">iOS 15.4</option>
+            <option value="12">Android 12</option>
+            <option value="11">Android 11</option>
+        </select>
+    </div>
+
+    <!-- Generate Button -->
+    <button class="generate-btn" onclick="generateUserAgent()">Generate User-Agent</button>
+
+    <!-- Display Generated User-Agent -->
+    <div class="user-agent-box">
+        <h2>Generated User-Agent:</h2>
+        <pre id="userAgent"></pre>
+    </div>
+
+    <!-- Copy to Clipboard Button -->
+    <button class="copy-btn" id="copyButton" onclick="copyToClipboard()">Copy User-Agent</button>
+
+    <!-- Status Message -->
+    <div class="status" id="status"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

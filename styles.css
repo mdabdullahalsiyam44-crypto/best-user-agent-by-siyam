@@ -1,0 +1,109 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(45deg, #ff7f50, #1e90ff);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #fff;
+}
+
+/* Container */
+.container {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    padding: 40px;
+    text-align: center;
+    width: 90%;
+    max-width: 600px;
+}
+
+/* Title */
+h1 {
+    color: #fff;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+/* Select Container */
+.select-container {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    background-color: #333;
+    border: 1px solid #555;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 16px;
+}
+
+/* Button Styles */
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.generate-btn {
+    background-color: #ff6347;
+    color: #fff;
+    margin-top: 20px;
+}
+
+.generate-btn:hover {
+    background-color: #e5533e;
+}
+
+.copy-btn {
+    background-color: #008CBA;
+    color: #fff;
+    margin-top: 15px;
+}
+
+.copy-btn:hover {
+    background-color: #005f6b;
+}
+
+/* User-Agent Box */
+.user-agent-box {
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+    text-align: left;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.status {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #ddd;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    button {
+        font-size: 16px;
+    }
+
+    select {
+        font-size: 14px;
+    }
+}
